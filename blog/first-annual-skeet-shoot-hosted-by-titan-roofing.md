@@ -78,4 +78,4 @@ Events like this are what make the Houston roofing community worth being part of
 
 Thanks again to Blackwood for the venue, to our sponsors, to Summer for making it all run, and to every person who came out. First annual means there's a second one coming.
 
-If your roof needs the same kind of precision we brought to the range — [schedule a free inspection](https://titanroofingtx.com/#contact) or call us at [(936) 203-0034](tel:+19362030034).
+If your roof needs the same kind of precision we brought to the range — [schedule a free inspection](https://titanroofingtx.com/#contact) or call Colin at [(936) 827-1550](tel:+19368271550).
